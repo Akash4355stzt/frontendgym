@@ -1,0 +1,76 @@
+/* index.css additions (append at bottom) */
+
+.btn-primary {
+  background: linear-gradient(90deg, #2563eb 0%, #06b6d4 100%);
+  color: white;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-primary-sm {
+  background: linear-gradient(90deg, #2563eb 0%, #06b6d4 100%);
+  color: white;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+/* smaller clean outline button handled inline via border + bg-white */
+
+.badge-shadow {
+  box-shadow: 0 12px 28px rgba(2, 6, 23, 0.08);
+}
+
+/* hero band (soft blue) */
+.bg-hero-gradient {
+  background: linear-gradient(
+    180deg,
+    rgba(239, 249, 255, 0.2) 0%,
+    rgba(240, 249, 255, 0.7) 40%,
+    rgba(248, 250, 255, 1) 100%
+  );
+}
+
+@keyframes gradient-x {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+.animate-gradient-x {
+  background-size: 200% 200%;
+  animation: gradient-x 6s ease infinite;
+}
+
+/* index.css additions for footer */
+footer a {
+  text-decoration: none;
+}
+footer a:focus {
+  outline: 2px solid rgba(37, 99, 235, 0.12);
+  outline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+  /* tighten vertical rhythm on larger screens */
+  footer .max-w-7xl {
+    padding-top: 2.25rem;
+    padding-bottom: 2.25rem;
+  }
+}
+
+:root {
+  --gf-primary: #ef476f;
+  --gf-accent: #06b6d4;
+}
+.btn-primary {
+  background: var(--gf-primary);
+}
+.text-primary {
+  color: var(--gf-primary);
+}
